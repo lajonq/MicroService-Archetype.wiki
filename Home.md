@@ -4,7 +4,7 @@ Welcome to the _REGARDS_ wiki!
 ***
 
 ### **Table of contents**
->* Installation guide  
+>* [Installation Guide](https://github.com/lajonq/MicroService-Archetype/wiki/InstallationGuide)  
 >* User manual  
 >* Operational manual  
 
