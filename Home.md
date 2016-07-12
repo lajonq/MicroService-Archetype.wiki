@@ -1,6 +1,6 @@
 Welcome to the _REGARDS_ wiki!
 
-# This is the documentation of REGARDS project.
+# This is all documentation of REGARDS project.
 ***
 
 ### **Table of contents**
