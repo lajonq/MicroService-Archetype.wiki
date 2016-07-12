@@ -1,3 +1,5 @@
+Welcome to the _REGARDS_ wiki!
+
 # This is the documentation of REGARDS project.
 ***
 
